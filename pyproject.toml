@@ -1,0 +1,9 @@
+[project]
+name = "ai-trip-planner"
+version = "0.1.0"
+description = "Deterministic rule-based AI trip planner"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
